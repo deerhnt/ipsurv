@@ -66,7 +66,7 @@ LocalDns: ['8.8.8.8', '8.8.4.4']
 
 ## Command options
 
-`ipsurv` have many options. Please read [Command arguments(.md) reference](https://deer-hunt.github.io/ipsurv/pages/ipscap-cmd/command_arguments.html).
+`ipsurv` have many options. Please read [Command arguments(.md) reference](https://deerhnt.github.io/ipsurv/pages/ipscap-cmd/command_arguments.html).
 
 **Options**
 
@@ -215,13 +215,13 @@ $ ipsurv 192.168.1.120 --format="hostname"
 
 > You can also find the Windows PC name in private network.
 
-More examples are [here](https://deer-hunt.github.io/ipsurv/pages/ipsurv-cmd/command_examples.html).
+More examples are [here](https://deerhnt.github.io/ipsurv/pages/ipsurv-cmd/command_examples.html).
 
 
 ## Output Format
 
 You can customize "Output Format" by ```--format``` option as follows. There are ```parameter - {}``` and ```profile - <>``` in ```--format```.
-For more information, please read [--format description](https://deer-hunt.github.io/ipsurv/pages/ipsurv-cmd/command_arguments.html#format), [Profiles](https://deer-hunt.github.io/ipsurv/pages/ipsurv-cmd/command_arguments.html#profiles), [Parameters](https://deer-hunt.github.io/ipsurv/pages/ipsurv-cmd/command_arguments.html#parameters).
+For more information, please read [--format description](https://deerhnt.github.io/ipsurv/pages/ipsurv-cmd/command_arguments.html#format), [Profiles](https://deerhnt.github.io/ipsurv/pages/ipsurv-cmd/command_arguments.html#profiles), [Parameters](https://deerhnt.github.io/ipsurv/pages/ipsurv-cmd/command_arguments.html#parameters).
 
 ```
 $ ipsurv github.io --format=heavy            # Profile
@@ -240,7 +240,7 @@ $ ipsurv wikipedia.org --format="<address>,{hostname},{ip_type}"     # Profile +
 `ipsurv` support [GeoIP2](https://github.com/maxmind/GeoIP2-python) optionally. If ```GeoIP2``` module is installed and there are ```mmdb``` files, You can use GeoIP2 features via `ipsurv`.
 When using the GeoIP2 module, network communication does not occur, which enables faster processing.
 
-Please refer to the [Using GeoIP2](https://deer-hunt.github.io/ipsurv/pages/ipsurv-cmd/using_geoip2.html) documentation in detail.
+Please refer to the [Using GeoIP2](https://deerhnt.github.io/ipsurv/pages/ipsurv-cmd/using_geoip2.html) documentation in detail.
 
 **Examples**
 
@@ -259,22 +259,22 @@ original,continent,continent_name,country,geo
 8.8.8.8,NA,North America,US,37.751;-97.822
 ```
 
-> `IpSuv` support customizing GeoIP2 data path by `IPSURV_CONF` env. Please read [here](https://deer-hunt.github.io/ipsurv/pages/ipsurv-cmd/command_arguments.html#environment-variable-ipsurv-conf) about `IPSURV_CONF`.
+> `IpSuv` support customizing GeoIP2 data path by `IPSURV_CONF` env. Please read [here](https://deerhnt.github.io/ipsurv/pages/ipsurv-cmd/command_arguments.html#environment-variable-ipsurv-conf) about `IPSURV_CONF`.
 
 
 ## Documents
 
-The following documents exist in `ipsurv`. You can read documents in [Documentation site](https://deer-hunt.github.io/ipsurv/).
+The following documents exist in `ipsurv`. You can read documents in [Documentation site](https://deerhnt.github.io/ipsurv/).
 
 | Title                       | Path                                        |
 |-------------------------------|---------------------------------------------|
-| **Command arguments**    | [command_arguments.md](https://deer-hunt.github.io/ipsurv/pages/ipsurv-cmd/command_arguments.html) |
-| **Command examples**               | [command_examples.md](https://deer-hunt.github.io/ipsurv/pages/ipsurv-cmd/command_examples.html)   |
-| **Program architecture and Classes** | [program_architecture_classes.md](https://deer-hunt.github.io/ipsurv/pages/ipsurv-cmd/program_architecture_classes.html) |
-| **Customizing and Examples**       | [customize_examples.md](https://deer-hunt.github.io/ipsurv/pages/ipsurv-cmd/customize_examples.html) |
-| **Development and Debugging**          | [development_debug.md](https://github.com/deer-hunt/ipsurv/blob/main/docs/development_debug.md)   |
-| **About Using GeoIP2** | [using_geoip2.md](https://deer-hunt.github.io/ipsurv/pages/ipsurv-cmd/using_geoip2.html)  |
-| **ipsurv's Major Modules and Classes** | [github.io / Modules and Classes reference](https://deer-hunt.github.io/ipsurv/py-modindex.html)  |
+| **Command arguments**    | [command_arguments.md](https://deerhnt.github.io/ipsurv/pages/ipsurv-cmd/command_arguments.html) |
+| **Command examples**               | [command_examples.md](https://deerhnt.github.io/ipsurv/pages/ipsurv-cmd/command_examples.html)   |
+| **Program architecture and Classes** | [program_architecture_classes.md](https://deerhnt.github.io/ipsurv/pages/ipsurv-cmd/program_architecture_classes.html) |
+| **Customizing and Examples**       | [customize_examples.md](https://deerhnt.github.io/ipsurv/pages/ipsurv-cmd/customize_examples.html) |
+| **Development and Debugging**          | [development_debug.md](https://github.com/deerhnt/ipsurv/blob/main/docs/development_debug.md)   |
+| **About Using GeoIP2** | [using_geoip2.md](https://deerhnt.github.io/ipsurv/pages/ipsurv-cmd/using_geoip2.html)  |
+| **ipsurv's Major Modules and Classes** | [github.io / Modules and Classes reference](https://deerhnt.github.io/ipsurv/py-modindex.html)  |
 
 
 ## Debugging

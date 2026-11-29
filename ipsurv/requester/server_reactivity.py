@@ -13,7 +13,7 @@ class ServerReactivity(Requester):
     :type timeout: float
 
     Description:
-    https://deer-hunt.github.io/ipsurv/pages/ipsurv-cmd/program_architecture_classes.html#requester
+    https://deerhnt.github.io/ipsurv/pages/ipsurv-cmd/program_architecture_classes.html#requester
     """
 
     def __init__(self, timeout=4.0):

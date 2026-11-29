@@ -17,10 +17,10 @@ class Constant:
   ipsurv self
 
 documents:
-  Documentation site: https://deer-hunt.github.io/ipsurv/
+  Documentation site: https://deerhnt.github.io/ipsurv/
 
   PyPI: https://pypi.org/project/ipsurv/
-  Github: https://github.com/deer-hunt/ipsurv/
+  Github: https://github.com/deerhnt/ipsurv/
 
 bundled tool:
   `ipscap`: Packet capture tool which support "ICMP, TCP, UDP" protocol. e.g. `ipscap --help`

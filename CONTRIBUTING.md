@@ -6,7 +6,7 @@ Thank you for considering contributing to the IpSurv! We appreciate your help an
 
 1. **Check for existing Issues**:
    
-   Before starting your work, please check the [Issues](https://github.com/deer-hunt/ipsurv/issues) to see if the issue or feature you want to work on has already been reported.
+   Before starting your work, please check the [Issues](https://github.com/deerhnt/ipsurv/issues) to see if the issue or feature you want to work on has already been reported.
 
 2. **Create a new Issue**:
    
@@ -16,7 +16,7 @@ Thank you for considering contributing to the IpSurv! We appreciate your help an
    
    Fork the repository on GitHub and clone it to your local machine:
    ```bash
-   git clone https://github.com/deer-hunt/ipsurv.git
+   git clone https://github.com/deerhnt/ipsurv.git
    ```
 
 4. **Create a new branch**:
@@ -28,7 +28,7 @@ Thank you for considering contributing to the IpSurv! We appreciate your help an
 
 5. **Develop and Make your changes**:
    
-   Develop and Implement your changes. [Documents](https://github.com/deer-hunt/ipsurv/tree/main/docs) should be somewhat helpful.
+   Develop and Implement your changes. [Documents](https://github.com/deerhnt/ipsurv/tree/main/docs) should be somewhat helpful.
 
 6. **Run tests**:
    
@@ -56,11 +56,11 @@ Thank you for considering contributing to the IpSurv! We appreciate your help an
 
 ## License
 
-By contributing to this project, you agree that your contributions will be licensed under the [MIT License](https://github.com/deer-hunt/ipsurv/blob/main/LICENSE.md).
+By contributing to this project, you agree that your contributions will be licensed under the [MIT License](https://github.com/deerhnt/ipsurv/blob/main/LICENSE.md).
 
 ## Contact
 
-If you have any questions, feel free to contact the project maintainer, [deer-hunt](https://github.com/deer-hunt).
+If you have any questions, feel free to contact the project maintainer, [deerhnt](https://github.com/deerhnt).
 
 
 Thank you for your contributions to IpSurv!

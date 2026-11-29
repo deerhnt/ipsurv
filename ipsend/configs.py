@@ -27,9 +27,9 @@ class Constant:
   ipsend '\\xaa\\x1e\\x00P\\xc9\\x94o"\\x005\\xb6\\x02P\\x18r\\x10y}\\x00\\x00GET / HTTP/1.1\\r\\nHost: google.com\\r\\n\\r\\n' --mode=TCP_HEADER --dest=172.217.31.174 --input=binary
 
 documents:
-  Documentation site: https://deer-hunt.github.io/ipsurv/
+  Documentation site: https://deerhnt.github.io/ipsurv/
   PyPI: https://pypi.org/project/ipsurv/
-  Github: https://github.com/deer-hunt/ipsurv/
+  Github: https://github.com/deerhnt/ipsurv/
 '''
 
     RECV_BUF_SIZE = 65565

@@ -9,7 +9,7 @@
 
 There are several example programs of how to customize. Please refer to the comments in each program for more details.
 
-**Path:** [``./examples/``](https://github.com/deer-hunt/ipsurv/tree/main/examples)
+**Path:** [``./examples/``](https://github.com/deerhnt/ipsurv/tree/main/examples)
 
 **Dir:** ```./ipsend/```
 
