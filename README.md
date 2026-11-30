@@ -16,7 +16,6 @@
 <img alt="GitHub code size in bytes" src="https://img.shields.io/github/languages/code-size/deerhnt/ipsurv">
 <a href="https://pypi.org/project/ipsurv"><img alt="Supported Versions" src="https://img.shields.io/pypi/pyversions/ipsurv.svg"></a>
 <a href="https://deerhnt.github.io/ipsurv/" alt="IpSurv's documentation site"><img src="https://img.shields.io/badge/stable%20docs-github.io-brightgreen?style=flat&color=%2373DC8C&label=Docs"/></a>
-<a href="https://app.fossa.com/projects/git%2Bgithub.com%2Fdeerhnt%2Fipsurv?ref=badge_shield" alt="FOSSA Status"><img src="https://app.fossa.com/api/projects/git%2Bgithub.com%2Fdeerhnt%2Fipsurv.svg?type=shield"/></a>
 
 </div>
 
